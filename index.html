@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Belka wspornikowa — wynik MES w AR</title>
+<title>Projekt 44 — wynik MES w AR</title>
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 <style>
   body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
@@ -23,14 +23,14 @@
 </head>
 <body>
 <header>
-  <h1>Belka wspornikowa 100 × 10 × 10 mm — naprężenia von Misesa</h1>
-  <p>Laboratorium rzeczywistości wirtualnej i rozszerzonej · zajęcia 1 · próba AR</p>
+  <h1>Belka utwardzona obustronne 190 × 10 × 12 mm — naprężenia von Misesa</h1>
+  <p>Mariusz Sudol - Projekt 44</p>
 </header>
 <main>
   <model-viewer
-    src="belka_konsolowa.glb"
-    ios-src="belka_konsolowa.usdz"
-    alt="Belka wspornikowa z mapą naprężeń von Misesa"
+    src="zal.glb"
+    ios-src="projekt_44.usdz"
+    alt="Belka utwardzona obustronnie"
     ar
     ar-modes="scene-viewer quick-look webxr"
     ar-scale="fixed"
@@ -42,18 +42,10 @@
     <button slot="ar-button" class="btn">Zobacz w AR na stole</button>
   </model-viewer>
 
-  <div class="legend"><img src="legenda.png" alt="Legenda: skala kolorów naprężeń von Misesa od 3 do 288 MPa"></div>
+  <div class="legend"><img src="legenda_44.png" ></div>
 
   <div class="info">
-    <b>Co oglądasz:</b> stalowa belka utwierdzona na jednym końcu i obciążona siłą 500 N na drugim —
-    ta sama, którą policzyłeś w FreeFEM. Kolor powierzchni to naprężenie zredukowane von Misesa
-    (niebieski — niskie, czerwony — wysokie). Model w AR ma prawdziwy rozmiar: 10 cm długości.
-  </div>
-  <div class="info">
-    <b>Skąd się wziął:</b> FreeFEM (<code>.vtu</code>) → powierzchnia i mapa kolorów (<code>.ply</code>)
-    → <code>.glb</code> / <code>.usdz</code> → ta strona (<code>&lt;model-viewer&gt;</code>) → Twój telefon.
-    Na zajęciach 2 przejdziesz tę drogę sam, w Blenderze, z własnym plikiem <code>wynik_01.ply</code>.
-  </div>
+    <b>Co oglądasz:</b> belka z mosiądzu CuZn37, utwierdzona obustronnie, obciążona siłą 1000 N na środku rozpiętości. Wymiary 190 x 10 x 12 mm. Kolory przedstawiają naprężenia von Misesa.  </div>
   <p class="hint">Android: Chrome z ARCore · iPhone: Safari (AR Quick Look). Jeśli przycisk AR się nie pojawia,
   telefon nie obsługuje AR — model nadal można obracać palcem.</p>
 </main>
